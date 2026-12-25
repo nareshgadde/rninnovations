@@ -189,6 +189,18 @@ textarea { resize: vertical; }
 .pp-tile { flex: 1; border-radius: 14px; background: var(--grad-soft); border: 1px solid #ede9fe; }
 .pp-btn { height: 40px; border-radius: 12px; background: var(--grad); }
 
+/* ── HeroWala showcase (shares the ProPop card layout) ──────── */
+.propop { scroll-margin-top: 64px; }
+.herowala { padding-top: 0; }
+.herowala .propop-card { background: linear-gradient(135deg, #17523a 0%, #1f6b4a 55%, #2d8a5f 100%); box-shadow: 0 20px 48px rgba(31,107,74,.22); }
+.herowala .propop-badge { background: #ffc72e; border-color: #ffc72e; color: #17523a; }
+.herowala .propop-list li::before { content: '★'; color: #ffc72e; }
+.hw-visual { position: relative; display: grid; gap: .8rem; }
+.hw-visual img { display: block; width: 100%; height: auto; border-radius: 14px; border: 3px solid #fff7e6; }
+.hw-visual .hw-main { border-width: 5px; border-radius: 20px; box-shadow: 0 24px 48px rgba(0,0,0,.28); }
+.hw-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+.btn-hero { background: #1f6b4a; box-shadow: 0 20px 48px rgba(31,107,74,.3); }
+
 /* ── CTA band ───────────────────────────────────────────────── */
 .cta-section {
   text-align: center; color: #fff; padding: clamp(3rem, 6vw, 5rem) 0;
@@ -251,11 +263,13 @@ textarea { resize: vertical; }
   font-size: 1rem; font-family: inherit; transition: border-color .2s, box-shadow .2s;
 }
 .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(99,102,241,.15); }
-.contact-form button { width: 100%; }
+.contact-form-container { align-self: start; }
+.contact-email-btn { width: 100%; margin: 1.4rem 0 1rem; }
+.contact-email-note { font-size: .92rem; color: var(--muted); overflow-wrap: anywhere; }
 
 /* ── Footer ─────────────────────────────────────────────────── */
 .footer { background: var(--bg-dark); color: #cbd5e1; padding: 3.5rem 0 2rem; margin-top: 0; }
-.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 2rem; }
+.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; gap: 2rem; }
 .footer-brand .logo { color: #fff; }
 .footer-brand p { margin-top: 1rem; color: #94a3b8; max-width: 320px; }
 .footer h4 { color: #fff; font-size: .95rem; margin-bottom: 1rem; }
@@ -270,13 +284,14 @@ textarea { resize: vertical; }
 /* ── Responsive ─────────────────────────────────────────────── */
 @media (max-width: 860px) {
   .propop-card { grid-template-columns: 1fr; }
-  .propop-visual { order: -1; }
+  .propop-visual, .hw-visual { order: -1; }
   .contact-content { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 640px) {
   .nav-container { flex-wrap: wrap; }
   .nav-menu { gap: 1rem; font-size: .9rem; }
+  .propop { scroll-margin-top: 156px; }
   .hero-stats { gap: 1.6rem; }
   .footer-grid { grid-template-columns: 1fr; }
 }
